@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bank Management API</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1220;color:#e8eef8;margin:0;display:grid;place-items:center;min-height:100vh}
+    main{width:min(720px,calc(100% - 40px));background:#121c2f;border:1px solid #263550;border-radius:18px;padding:34px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+    h1{margin:0 0 10px;font-size:2rem}.ok{color:#70e1a1}.muted{color:#aab7ca;line-height:1.6}
+    a{display:inline-block;margin:16px 12px 0 0;padding:11px 16px;border-radius:10px;background:#e8eef8;color:#0b1220;text-decoration:none;font-weight:700}
+    code{background:#09101c;padding:3px 7px;border-radius:6px}
+  </style>
+</head>
+<body>
+<main>
+  <h1><span class="ok">●</span> Bank Management API is running</h1>
+  <p class="muted">The Spring Boot backend is online. Use Swagger to test registration, login, accounts, deposits, withdrawals, transfers and transaction history.</p>
+  <p class="muted">Health endpoint: <code>/actuator/health</code></p>
+  <a href="/swagger-ui.html">Open Swagger UI</a>
+  <a href="/actuator/health">Health Check</a>
+</main>
+</body>
+</html>

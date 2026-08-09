@@ -1,0 +1,50 @@
+@baseUrl = http://localhost:8080
+@token = TOKEN_HERE
+
+### Register
+POST {{baseUrl}}/api/auth/register
+Content-Type: application/json
+
+{"name":"Qusay Jaz","email":"qusay@example.com","password":"123456"}
+
+### Login
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{"email":"qusay@example.com","password":"123456"}
+
+### Create account
+POST {{baseUrl}}/api/accounts
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{"accountType":"CHECKING"}
+
+### List my accounts
+GET {{baseUrl}}/api/accounts
+Authorization: Bearer {{token}}
+
+### Deposit
+POST {{baseUrl}}/api/accounts/1/deposit
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{"amount":1000.00,"description":"Initial deposit"}
+
+### Withdraw
+POST {{baseUrl}}/api/accounts/1/withdraw
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{"amount":50.00,"description":"Cash withdrawal"}
+
+### Transfer
+POST {{baseUrl}}/api/accounts/transfer
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{"fromAccountId":1,"toAccountId":2,"amount":25.00,"description":"Transfer"}
+
+### Transactions
+GET {{baseUrl}}/api/accounts/1/transactions
+Authorization: Bearer {{token}}
