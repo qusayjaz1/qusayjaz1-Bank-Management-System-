@@ -6,6 +6,7 @@ import com.qj.bank.dto.AccountDtos.MoneyRequest;
 import com.qj.bank.dto.AccountDtos.TransactionResponse;
 import com.qj.bank.dto.AccountDtos.TransferRequest;
 import com.qj.bank.service.AccountService;
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -17,6 +18,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
 import java.util.Map;
 
+@SecurityRequirement(name = "bearerAuth")
 @RestController
 @RequestMapping("/api/accounts")
 public class AccountController {
